@@ -2,56 +2,75 @@
 # Inventory Stock & Reorder Alert System
 
 ## Project Overview
-This project is a C language-based inventory management system used to manage store stock, sales, restocking operations, and reorder alerts.
+This project is developed using C programming language to manage inventory stock, sales, restocking operations, and reorder alerts.
 
 ## Features
-- Add new inventory items.
-- Prevent duplicate item IDs.
-- Display all inventory items.
-- Sell or issue stock.
-- Restock items using ID or name.
-- Generate reorder alert reports.
-- Calculate total inventory valuation.
-- Validate stock quantities.
+1. Add new inventory items.
+2. Display all inventory items.
+3. Sell or issue stock.
+4. Restock items using ID or name.
+5. Generate reorder alert reports.
+6. Calculate total inventory valuation.
+7. Prevent duplicate item IDs.
+8. Prevent selling more than available stock.
 
 ## Data Structure
-The project uses a structure named InventoryItem containing:
+The project uses an InventoryItem structure containing:
 - itemId
-- name
-- category
+- name[35]
+- category[20]
 - stock
 - reorderLevel
 - price
 
 ## Compilation
+
 gcc inventory.c -o inventory
 
 ## Execution
+
 Windows:
 .\inventory.exe
 
 Linux:
 ./inventory
 
-## Sample Input
+## Sample Input and Output
+
+### Adding an Item
+
+Input:
 1
 101
 Pen
 Stationery
-10
+4
 5
 10
-5
-7
 
-## Sample Output
+Output:
 Item added successfully!
 
+### Reorder Alert Report
+
+Input:
+5
+
+Output:
 ===== REORDER REPORT =====
-ID       Name                 Stock      Suggested Qty
-101      Pen                  10         (No alert)
+ID       Name    Stock    Suggested Qty
+101      Pen     4        6
 
-Thank you for using Inventory System!
+### Inventory Valuation
 
-## Language
-C Programming Language
+Input:
+6
+
+Output:
+Total Inventory Valuation: Rs. 40.00
+
+## Programming Language
+C
+
+## Project Type
+C Programming Language Course Project
